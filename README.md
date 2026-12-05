@@ -2,10 +2,18 @@
 Este proyecto consiste en desarrollar una MiniERP básica con Django para gestionar ventas. La idea es tener un sistema que permita registrar clientes, productos y pedidos, con su respectivo panel de administración para poder gestionar todo desde el Django Admin
 
 ## **1. Tecnologías utilizadas**
-![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+## Funcionalidades
+- Gestión de clientes, productos y pedidos desde Django Admin.
+- Cálculo de importes e IVA y conservación de datos históricos en las líneas de pedido.
+- Seguimiento de oportunidades comerciales y dashboard con tasa de conversión.
+- API REST de consulta de productos para usuarios autenticados.
+  
 ## **2. Modelado de Datos**
 ### 2.1 Clasificar entidades
 
